@@ -84,9 +84,9 @@ No database, no Prisma, no migrations, no keys at rest — nothing to set up.
 
 This tool has no memory of its own — work against the shared ones:
 
-- `hrn:memory:hadronmemory.com::dev` — findings, conventions, the
+- `hrn:mem:hadronmemory.com:dev` — findings, conventions, the
   capability-tool pattern (`capability-tool-pattern`), deploy runbook
-- `hrn:memory:hadronmemory.com::specs` — product specs (`cor:web:020*` is the
+- `hrn:mem:hadronmemory.com:specs` — product specs (`cor:web:020*` is the
   web-search capability contract this tool implements)
 
 Query Hadron before reading code/design (`hadron_find_nodes` → `hadron_get_node`),
